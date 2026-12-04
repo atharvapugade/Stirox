@@ -74,8 +74,13 @@ export default function PrivacyPolicyPage() {
                 Contact page
               </a>{" "}
               or emailing{" "}
-              <span className="text-ink font-medium">{siteConfig.contact.email}</span>{" "}
-              {!siteConfig.contact.emailVerified && "(configurable placeholder)"}.
+              <a
+                href={`mailto:${siteConfig.contact.email}`}
+                className="text-ink font-medium underline hover:text-accent"
+              >
+                {siteConfig.contact.email}
+              </a>
+              .
             </p>
           </section>
         </div>

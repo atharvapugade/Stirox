@@ -33,7 +33,7 @@ export function InnovationSection() {
         <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
           {innovationPillars.map((pillar, idx) => (
             <StaggerItem key={pillar.title}>
-              <div className="h-full rounded-xl sm:rounded-2xl border border-line bg-white p-5 sm:p-7 transition-all duration-300 sm:hover:-translate-y-1 hover:border-ink/25 hover:shadow-[0_12px_30px_rgba(11,14,20,0.06)]">
+              <div className="h-full rounded-xl sm:rounded-2xl border border-line bg-white p-5 sm:p-7 transition-all duration-300 sm:hover:-translate-y-1 hover:border-accent/35 hover:shadow-[0_12px_30px_rgba(29,78,216,0.07)]">
                 <span className="font-mono text-xs text-accent font-medium">
                   0{idx + 1}
                 </span>

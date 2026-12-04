@@ -17,7 +17,7 @@ export function ScrollProgressBar() {
     <motion.div
       style={{ scaleX }}
       aria-hidden="true"
-      className="fixed top-0 left-0 right-0 h-[2px] bg-ink origin-left z-[60]"
+      className="fixed top-0 left-0 right-0 h-[2.5px] bg-gradient-to-r from-accent to-sky origin-left z-[60]"
     />
   );
 }

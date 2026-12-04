@@ -10,13 +10,15 @@ const config = {
     extend: {
       colors: {
         canvas: "#FFFFFF",
-        alabaster: "#F6F8FB",
-        surface: "#EEF2F7",
-        ink: "#0B0E14",
-        muted: "#4B5565",
-        subtle: "#788292",
-        accent: "#2563EB",
-        line: "#E4E8F0",
+        alabaster: "#F5F7FA",
+        surface: "#EBF0F7",
+        ink: "#0A1628",
+        navy: "#0F2547",
+        muted: "#475569",
+        subtle: "#64748B",
+        accent: "#1D4ED8",
+        sky: "#0284C7",
+        line: "#E2E8F0",
       },
       fontFamily: {
         sans: ["'DM Sans Variable'", "system-ui", "sans-serif"],
@@ -25,7 +27,7 @@ const config = {
       },
       backgroundImage: {
         "radial-soft":
-          "radial-gradient(ellipse at top, rgba(37, 99, 235, 0.06) 0%, rgba(11, 14, 20, 0.02) 45%, transparent 72%)",
+          "radial-gradient(ellipse at top, rgba(29, 78, 216, 0.08) 0%, rgba(2, 132, 199, 0.03) 45%, transparent 72%)",
       },
     },
   },

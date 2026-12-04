@@ -12,11 +12,11 @@ export function SectionHeader({
     <div className={`${alignClass} ${className}`}>
       {eyebrow && (
         <div
-          className={`inline-flex items-center gap-2 mb-2.5 sm:mb-3 text-[10px] sm:text-[11px] font-mono uppercase tracking-[0.22em] text-subtle ${
+          className={`inline-flex items-center gap-2 mb-2.5 sm:mb-3 text-[10px] sm:text-[11px] font-mono uppercase tracking-[0.22em] text-accent font-medium ${
             align === "center" ? "justify-center" : ""
           }`}
         >
-          <span className="h-[1px] w-4 sm:w-5 bg-ink/30" aria-hidden="true" />
+          <span className="h-[1.5px] w-4 sm:w-5 bg-accent" aria-hidden="true" />
           <span>{eyebrow}</span>
         </div>
       )}

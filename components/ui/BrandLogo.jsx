@@ -26,7 +26,7 @@ export function BrandLogo({
     ? "h-8 w-auto"
     : size === "footer"
     ? "h-9 sm:h-11 w-auto"
-    : "h-7 sm:h-9 w-auto";
+    : "h-7 sm:h-9 w-auto max-w-[130px] sm:max-w-none";
 
   const img = (
     <Image
@@ -35,12 +35,14 @@ export function BrandLogo({
       width={width}
       height={height}
       priority={priority}
+      unoptimized
+      style={{ width: "auto" }}
       className={`${sizeClass} object-contain select-none`}
     />
   );
 
   if (!href) {
-    return <div className={`inline-flex items-center ${className}`}>{img}</div>;
+    return <div className={`inline-flex items-center shrink-0 ${className}`}>{img}</div>;
   }
 
   return (

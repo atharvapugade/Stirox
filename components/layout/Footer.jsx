@@ -151,9 +151,12 @@ export function Footer() {
               <li className="flex items-start gap-2">
                 <Mail className="w-4 h-4 text-ink/70 shrink-0 mt-0.5" aria-hidden="true" />
                 <div className="min-w-0">
-                  <span className="block text-ink break-all">
+                  <a
+                    href={`mailto:${siteConfig.contact.email}`}
+                    className="block text-ink hover:text-accent transition-colors break-all"
+                  >
                     {siteConfig.contact.email}
-                  </span>
+                  </a>
                   {!siteConfig.contact.emailVerified && (
                     <span className="text-[11px] font-mono text-subtle">
                       [Placeholder]
@@ -163,22 +166,25 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-2">
                 <Phone className="w-4 h-4 text-ink/70 shrink-0 mt-0.5" aria-hidden="true" />
-                <div>
-                  <span className="block text-ink">
-                    {siteConfig.contact.phone}
-                  </span>
-                  {!siteConfig.contact.phoneVerified && (
-                    <span className="text-[11px] font-mono text-subtle">
-                      [Placeholder]
-                    </span>
-                  )}
+                <div className="space-y-1">
+                  {siteConfig.contact.phones.map((item) => (
+                    <a
+                      key={item.tel}
+                      href={`tel:${item.tel}`}
+                      className="block text-ink hover:text-accent transition-colors whitespace-nowrap"
+                    >
+                      {item.display}
+                    </a>
+                  ))}
                 </div>
               </li>
               <li className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-ink/70 shrink-0 mt-0.5" aria-hidden="true" />
                 <div>
-                  <span className="block text-ink">
-                    {siteConfig.contact.address.line1}
+                  <span className="block text-ink leading-relaxed">
+                    {siteConfig.contact.address.verified
+                      ? siteConfig.contact.address.fullFormatted
+                      : siteConfig.contact.address.line1}
                   </span>
                   {!siteConfig.contact.address.verified && (
                     <span className="text-[11px] font-mono text-subtle">

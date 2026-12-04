@@ -34,30 +34,48 @@ export function TechExpertiseSection() {
             role="tab"
             aria-selected={selectedId === "all"}
             onClick={() => setSelectedId("all")}
-            className={`shrink-0 rounded-full px-4 py-2 text-xs font-medium transition-all ${
+            className={`relative shrink-0 rounded-full px-4 py-2 text-xs font-medium transition-colors ${
               selectedId === "all"
-                ? "bg-ink text-white font-semibold shadow-sm"
+                ? "text-white font-semibold"
                 : "border border-line bg-white text-muted hover:text-ink hover:border-ink/30"
             }`}
           >
-            All
+            {selectedId === "all" && (
+              <motion.span
+                layoutId="techTabPill"
+                transition={{ type: "spring", stiffness: 380, damping: 32 }}
+                className="absolute inset-0 rounded-full bg-navy"
+              />
+            )}
+            <span className="relative z-10">All</span>
           </button>
-          {techCategories.map((cat) => (
-            <button
-              key={cat.id}
-              type="button"
-              role="tab"
-              aria-selected={selectedId === cat.id}
-              onClick={() => setSelectedId(cat.id)}
-              className={`shrink-0 rounded-full px-4 py-2 text-xs font-medium transition-all ${
-                selectedId === cat.id
-                  ? "bg-ink text-white font-semibold shadow-sm"
-                  : "border border-line bg-white text-muted hover:text-ink hover:border-ink/30"
-              }`}
-            >
-              {cat.title}
-            </button>
-          ))}
+
+          {techCategories.map((cat) => {
+            const isSelected = selectedId === cat.id;
+            return (
+              <button
+                key={cat.id}
+                type="button"
+                role="tab"
+                aria-selected={isSelected}
+                onClick={() => setSelectedId(cat.id)}
+                className={`relative shrink-0 rounded-full px-4 py-2 text-xs font-medium transition-colors ${
+                  isSelected
+                    ? "text-white font-semibold"
+                    : "border border-line bg-white text-muted hover:text-ink hover:border-ink/30"
+                }`}
+              >
+                {isSelected && (
+                  <motion.span
+                    layoutId="techTabPill"
+                    transition={{ type: "spring", stiffness: 380, damping: 32 }}
+                    className="absolute inset-0 rounded-full bg-navy"
+                  />
+                )}
+                <span className="relative z-10">{cat.title}</span>
+              </button>
+            );
+          })}
         </div>
 
         <motion.div layout className="divide-y divide-line">
@@ -80,7 +98,7 @@ export function TechExpertiseSection() {
                   {cat.items.map((tech) => (
                     <span
                       key={tech}
-                      className="rounded-lg border border-line bg-white px-3 py-1.5 text-xs font-mono text-ink shadow-[0_1px_2px_rgba(11,14,20,0.03)] hover:border-ink/30 transition-colors"
+                      className="rounded-lg border border-line bg-white px-3 py-1.5 text-xs font-mono text-ink shadow-[0_1px_2px_rgba(15,23,42,0.03)] hover:border-accent/40 transition-colors"
                     >
                       {tech}
                     </span>

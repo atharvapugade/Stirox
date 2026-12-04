@@ -1,6 +1,7 @@
 import { buildPageMetadata } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
 import { HeroSection } from "@/components/sections/HeroSection";
+import { TechMarqueeSection } from "@/components/sections/TechMarqueeSection";
 import { CompanyIntroSection } from "@/components/sections/CompanyIntroSection";
 import { ServicesGridSection } from "@/components/sections/ServicesGridSection";
 import { IndustriesSection } from "@/components/sections/IndustriesSection";
@@ -32,6 +33,7 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
+      <TechMarqueeSection />
       <CompanyIntroSection />
       <ServicesGridSection />
       <IndustriesSection />

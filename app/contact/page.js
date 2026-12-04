@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Clock, MessageSquare } from "lucide-react";
+import { Mail, Phone, MapPin, Clock, MessageSquare, ArrowUpRight } from "lucide-react";
 import { buildPageMetadata } from "@/lib/seo";
 import { siteConfig } from "@/config/site";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
@@ -23,7 +23,7 @@ export default function ContactPage() {
 
   return (
     <>
-      <section className="pt-24 pb-10 sm:pt-36 sm:pb-16 border-b border-line bg-subtle-grid relative">
+      <section className="pt-24 pb-10 sm:pt-36 sm:pb-16 border-b border-line bg-subtle-grid relative overflow-hidden">
         <div
           className="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 h-96 w-[760px] bg-radial-soft"
           aria-hidden="true"
@@ -59,11 +59,8 @@ export default function ContactPage() {
                     Direct Contact Channels
                   </h2>
                   <p className="mt-1.5 text-sm text-muted">
-                    Configurable in{" "}
-                    <code className="text-xs font-mono text-ink bg-alabaster px-1.5 py-0.5 rounded">
-                      config/site.js
-                    </code>
-                    .
+                    Reach out to {siteConfig.companyName} directly by email,
+                    office visit, or project inquiry form.
                   </p>
                 </div>
 
@@ -74,16 +71,14 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="text-xs font-mono uppercase tracking-wider text-subtle">
-                        Business Email
+                        Official Email
                       </p>
-                      <p className="text-sm font-medium text-ink mt-0.5 break-all">
+                      <a
+                        href={`mailto:${siteConfig.contact.email}`}
+                        className="text-sm font-medium text-ink hover:text-accent transition-colors mt-0.5 block break-all"
+                      >
                         {siteConfig.contact.email}
-                      </p>
-                      {!siteConfig.contact.emailVerified && (
-                        <p className="text-xs text-subtle mt-0.5">
-                          [Placeholder — update once official inbox is active]
-                        </p>
-                      )}
+                      </a>
                     </div>
                   </div>
 
@@ -93,16 +88,19 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="text-xs font-mono uppercase tracking-wider text-subtle">
-                        Phone
+                        Phone Numbers
                       </p>
-                      <p className="text-sm font-medium text-ink mt-0.5">
-                        {siteConfig.contact.phone}
-                      </p>
-                      {!siteConfig.contact.phoneVerified && (
-                        <p className="text-xs text-subtle mt-0.5">
-                          [Placeholder — update with verified business line]
-                        </p>
-                      )}
+                      <div className="mt-0.5 space-y-1">
+                        {siteConfig.contact.phones.map((item) => (
+                          <a
+                            key={item.tel}
+                            href={`tel:${item.tel}`}
+                            className="block text-sm font-medium text-ink hover:text-accent transition-colors"
+                          >
+                            {item.display}
+                          </a>
+                        ))}
+                      </div>
                     </div>
                   </div>
 
@@ -114,14 +112,24 @@ export default function ContactPage() {
                       <p className="text-xs font-mono uppercase tracking-wider text-subtle">
                         Office Address
                       </p>
-                      <p className="text-sm font-medium text-ink mt-0.5">
+                      <p className="text-sm font-medium text-ink mt-0.5 leading-relaxed">
                         {siteConfig.contact.address.line1}
                       </p>
-                      <p className="text-xs text-muted mt-0.5">
-                        {siteConfig.contact.address.verified
-                          ? `${siteConfig.contact.address.city}, ${siteConfig.contact.address.state}, ${siteConfig.contact.address.country}`
-                          : "[Office address placeholder — update in config/site.js]"}
+                      <p className="text-xs text-muted mt-0.5 leading-relaxed">
+                        {siteConfig.contact.address.line2} &mdash;{" "}
+                        {siteConfig.contact.address.postalCode}
                       </p>
+                      {siteConfig.contact.googleMapsLink && (
+                        <a
+                          href={siteConfig.contact.googleMapsLink}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="mt-1.5 inline-flex items-center gap-1 text-xs font-semibold text-accent hover:underline"
+                        >
+                          <span>Open in Google Maps</span>
+                          <ArrowUpRight className="w-3.5 h-3.5" />
+                        </a>
+                      )}
                     </div>
                   </div>
 
@@ -186,8 +194,9 @@ export default function ContactPage() {
                       Location Map Integration
                     </p>
                     <p className="text-sm text-muted leading-relaxed">
-                      Google Maps embed activates automatically once your office address and{" "}
-                      <code className="font-mono text-xs text-ink">
+                      Google Maps embed activates automatically once your office
+                      address and{" "}
+                      <code className="font-mono text-xs text-ink break-all">
                         NEXT_PUBLIC_GOOGLE_MAPS_EMBED_URL
                       </code>{" "}
                       are supplied.

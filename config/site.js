@@ -1,8 +1,7 @@
 /**
  * Central site configuration for STIROX Technologies Pvt. Ltd.
- * Update the contact, address, and social fields here once official
- * company details are finalized. Placeholders are marked clearly and
- * intentionally excluded from structured JSON-LD schema until verified.
+ * Official email and corporate address are verified and active across
+ * UI, footer, contact page, and JSON-LD structured data.
  */
 export const siteConfig = {
   companyName: "STIROX Technologies Pvt. Ltd.",
@@ -25,25 +24,34 @@ export const siteConfig = {
     isPlaceholder: false,
   },
   contact: {
-    email: "contact@stiroxtechnologies.com",
-    emailVerified: false,
-    emailPlaceholderLabel:
-      "Official email pending configuration (Placeholder: contact@stiroxtechnologies.com)",
-    phone: "+91 (000) 000-0000",
-    phoneVerified: false,
-    phonePlaceholderLabel: "Official phone number to be updated",
+    email: "hr@stirox.in",
+    emailVerified: true,
+    phone: "+91 9561701860",
+    secondaryPhone: "+91 9322299788",
+    phones: [
+      { display: "+91 9561701860", tel: "+919561701860" },
+      { display: "+91 9322299788", tel: "+919322299788" },
+    ],
+    phoneVerified: true,
     whatsappNumber: "",
     whatsappVerified: false,
     address: {
-      line1: "Corporate Office Address — To Be Updated",
-      city: "City",
-      state: "State",
+      line1: "900/6, Bhagyrekha Apartment, Vrundavan Colony",
+      line2:
+        "Rachanakar Soc., Devkar Panand Road, Behind Kushal (Valvekar) Hospital, Landmark: Yashwant Lawn",
+      postalCode: "416007",
       country: "India",
-      postalCode: "",
-      verified: false,
+      countryCode: "IN",
+      fullFormatted:
+        "900/6, Bhagyrekha Apartment, Vrundavan Colony, Rachanakar Soc., Devkar Panand Road, Behind Kushal (Valvekar) Hospital, Landmark: Yashwant Lawn - 416007",
+      verified: true,
     },
-    businessHours: "Monday – Friday, 9:30 AM – 6:30 PM IST (Configurable)",
-    googleMapsEmbedUrl: process.env.NEXT_PUBLIC_GOOGLE_MAPS_EMBED_URL || "",
+    businessHours: "Monday – Friday, 9:30 AM – 6:30 PM IST",
+    googleMapsEmbedUrl:
+      process.env.NEXT_PUBLIC_GOOGLE_MAPS_EMBED_URL ||
+      "https://maps.google.com/maps?q=Devkar%20Panand%20Road%20Yashwant%20Lawn%20416007&t=&z=16&ie=UTF8&iwloc=&output=embed",
+    googleMapsLink:
+      "https://www.google.com/maps/search/?api=1&query=900%2F6+Bhagyrekha+Apartment+Devkar+Panand+Road+Yashwant+Lawn+416007",
   },
   social: {
     linkedin: "",

@@ -36,7 +36,7 @@ export function WhyChooseSection() {
           <StaggerContainer className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
             {whyChooseStirox.map((item) => (
               <StaggerItem key={item.code}>
-                <div className="h-full rounded-xl sm:rounded-2xl border border-line bg-alabaster/70 p-4 sm:p-7 transition-all duration-300 hover:bg-white hover:border-ink/25 hover:shadow-[0_10px_28px_rgba(11,14,20,0.05)]">
+                <div className="h-full rounded-xl sm:rounded-2xl border border-line bg-alabaster/70 p-4 sm:p-7 transition-all duration-300 hover:bg-white hover:border-accent/35 hover:shadow-[0_12px_28px_rgba(29,78,216,0.06)]">
                   <span className="font-mono text-xs text-accent font-medium">
                     /{item.code}
                   </span>

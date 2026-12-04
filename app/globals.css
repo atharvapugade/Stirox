@@ -10,19 +10,20 @@
   html {
     scroll-behavior: smooth;
     background-color: #ffffff;
-    color: #0b0e14;
+    color: #0a1628;
+    overflow-x: clip;
   }
 
   body {
     background-color: #ffffff;
-    color: #0b0e14;
-    overflow-x: hidden;
+    color: #0a1628;
+    overflow-x: clip;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
   ::selection {
-    background-color: #0b0e14;
+    background-color: #1d4ed8;
     color: #ffffff;
   }
 }
@@ -31,12 +32,12 @@
   .bg-subtle-grid {
     background-image: linear-gradient(
         to right,
-        rgba(11, 14, 20, 0.04) 1px,
+        rgba(10, 22, 40, 0.04) 1px,
         transparent 1px
       ),
       linear-gradient(
         to bottom,
-        rgba(11, 14, 20, 0.04) 1px,
+        rgba(10, 22, 40, 0.04) 1px,
         transparent 1px
       );
     background-size: 56px 56px;
@@ -52,8 +53,29 @@
   }
 }
 
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marqueeScroll 28s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .animate-marquee {
+    animation: none;
   }
 }
