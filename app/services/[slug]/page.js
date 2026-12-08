@@ -24,12 +24,14 @@ export async function generateMetadata({ params }) {
   if (!service) return {};
 
   return buildPageMetadata({
-    title: service.seoTitle || `${service.title} | ${siteConfig.companyName}`,
-    description: service.seoDescription || service.shortDescription,
+    title: `${service.title} in Kolhapur | ${siteConfig.companyName}`,
+    description: `${service.seoDescription || service.shortDescription} Delivered by ${siteConfig.companyName}, Kolhapur, Maharashtra.`,
     path: `/services/${service.slug}`,
     keywords: [
       service.title,
-      `${service.title} Services`,
+      `${service.title} in Kolhapur`,
+      `${service.title} Kolhapur Maharashtra`,
+      `IT Company in Kolhapur`,
       ...service.technologies,
       "STIROX Technologies",
     ],

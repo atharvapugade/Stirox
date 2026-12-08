@@ -1,14 +1,17 @@
 /**
  * Central site configuration for STIROX Technologies Pvt. Ltd.
- * Official email and corporate address are verified and active across
- * UI, footer, contact page, and JSON-LD structured data.
+ * Official registration details (December 2026, Kolhapur, Maharashtra),
+ * email, phone numbers, and corporate address are verified and active across
+ * UI, footer, contact page, llms.txt, and JSON-LD structured data.
  */
 export const siteConfig = {
   companyName: "STIROX Technologies Pvt. Ltd.",
   shortName: "STIROX",
   tagline: "Engineering Digital Possibilities. Empowering Business Growth.",
+  foundingDate: "2026-12",
+  registeredLabel: "Registered December 2026",
   description:
-    "STIROX Technologies Pvt. Ltd. is a modern IT and software engineering partner delivering custom software, web and mobile applications, AI solutions, cloud architecture, and digital transformation across industries.",
+    "STIROX Technologies Pvt. Ltd. is an IT and software development company registered in December 2026 in Kolhapur, Maharashtra, India, delivering custom software, website and mobile app development, AI/ML solutions, ERP/CRM systems, cloud engineering, and IT consulting.",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://stiroxtechnologies.com",
   logo: {
     light: "/logo/stirox-logo-light.png",
@@ -39,19 +42,23 @@ export const siteConfig = {
       line1: "900/6, Bhagyrekha Apartment, Vrundavan Colony",
       line2:
         "Rachanakar Soc., Devkar Panand Road, Behind Kushal (Valvekar) Hospital, Landmark: Yashwant Lawn",
+      city: "Kolhapur",
+      state: "Maharashtra",
+      stateCode: "MH",
       postalCode: "416007",
       country: "India",
       countryCode: "IN",
       fullFormatted:
-        "900/6, Bhagyrekha Apartment, Vrundavan Colony, Rachanakar Soc., Devkar Panand Road, Behind Kushal (Valvekar) Hospital, Landmark: Yashwant Lawn - 416007",
+        "900/6, Bhagyrekha Apartment, Vrundavan Colony, Rachanakar Soc., Devkar Panand Road, Behind Kushal (Valvekar) Hospital, Landmark: Yashwant Lawn, Kolhapur, Maharashtra 416007, India",
       verified: true,
     },
+    areaServed: ["Kolhapur", "Maharashtra", "India", "Worldwide"],
     businessHours: "Monday – Friday, 9:30 AM – 6:30 PM IST",
     googleMapsEmbedUrl:
       process.env.NEXT_PUBLIC_GOOGLE_MAPS_EMBED_URL ||
-      "https://maps.google.com/maps?q=Devkar%20Panand%20Road%20Yashwant%20Lawn%20416007&t=&z=16&ie=UTF8&iwloc=&output=embed",
+      "https://maps.google.com/maps?q=Devkar%20Panand%20Road%20Yashwant%20Lawn%20Kolhapur%20416007&t=&z=16&ie=UTF8&iwloc=&output=embed",
     googleMapsLink:
-      "https://www.google.com/maps/search/?api=1&query=900%2F6+Bhagyrekha+Apartment+Devkar+Panand+Road+Yashwant+Lawn+416007",
+      "https://www.google.com/maps/search/?api=1&query=900%2F6+Bhagyrekha+Apartment+Devkar+Panand+Road+Yashwant+Lawn+Kolhapur+416007",
   },
   social: {
     linkedin: "",

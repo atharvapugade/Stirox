@@ -9,23 +9,27 @@ import { WhyChooseSection } from "@/components/sections/WhyChooseSection";
 import { TechExpertiseSection } from "@/components/sections/TechExpertiseSection";
 import { ProcessSection } from "@/components/sections/ProcessSection";
 import { InnovationSection } from "@/components/sections/InnovationSection";
+import { FaqGeoSection } from "@/components/sections/FaqGeoSection";
 import { CtaSection } from "@/components/sections/CtaSection";
 
 export const metadata = buildPageMetadata({
-  title: `${siteConfig.companyName} | Software Development, AI & Digital Transformation`,
+  title: `${siteConfig.companyName} | IT & Software Development Company in Kolhapur`,
   description:
-    "STIROX Technologies Pvt. Ltd. is a modern IT startup delivering custom software development, web & mobile applications, AI solutions, cloud engineering, and digital transformation across industries.",
+    "STIROX Technologies Pvt. Ltd. is an IT and software development company registered in December 2026 in Kolhapur, Maharashtra, offering custom software, web and mobile app development, AI/ML solutions, ERP/CRM, cloud engineering, and IT consulting.",
   path: "/",
   keywords: [
-    "Software Development Company",
-    "Custom Software Development Services",
-    "Website Development Company",
-    "Mobile App Development Company",
-    "AI Development Services",
-    "IT Consulting Services",
-    "Enterprise Software Solutions",
-    "Digital Transformation Services",
+    "STIROX",
     "STIROX Technologies",
+    "STIROX Technologies Pvt Ltd",
+    "STIROX Kolhapur",
+    "IT Company in Kolhapur",
+    "Software Development Company in Kolhapur",
+    "Web Development Company in Kolhapur",
+    "Mobile App Development Kolhapur",
+    "AI Development Services Kolhapur",
+    "IT Consulting Services Maharashtra",
+    "Custom Software Development Services",
+    "Digital Transformation Services",
   ],
 });
 
@@ -41,6 +45,7 @@ export default function HomePage() {
       <TechExpertiseSection />
       <ProcessSection />
       <InnovationSection />
+      <FaqGeoSection />
       <CtaSection />
     </>
   );

@@ -26,13 +26,14 @@ export async function generateMetadata({ params }) {
   if (!industry) return {};
 
   return buildPageMetadata({
-    title: industry.seoTitle || `${industry.title} Solutions | ${siteConfig.companyName}`,
-    description: industry.seoDescription || industry.shortDescription,
+    title: `${industry.title} Software Solutions in Kolhapur | ${siteConfig.companyName}`,
+    description: `${industry.seoDescription || industry.shortDescription} Tailored by ${siteConfig.companyName}, Kolhapur, Maharashtra.`,
     path: `/industries/${industry.slug}`,
     keywords: [
       `${industry.title} Software`,
+      `${industry.shortTitle} IT Solutions Kolhapur`,
       `${industry.shortTitle} Digital Transformation`,
-      "Custom Software Development",
+      "IT Company in Kolhapur",
       "STIROX Technologies",
     ],
   });

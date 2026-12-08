@@ -6,10 +6,16 @@ import { Reveal } from "@/components/animations/MotionPrimitives";
 import { ContactForm } from "@/components/forms/ContactForm";
 
 export const metadata = buildPageMetadata({
-  title: `Contact Us | ${siteConfig.companyName}`,
+  title: `Contact Us | ${siteConfig.companyName} — Kolhapur IT & Software Partner`,
   description:
-    "Connect with STIROX Technologies Pvt. Ltd. to discuss custom software development, web and mobile applications, AI solutions, or IT consulting.",
+    "Contact STIROX Technologies Pvt. Ltd. in Kolhapur, Maharashtra (Devkar Panand Road, 416007). Email hr@stirox.in or call +91 9561701860 / +91 9322299788 for custom software, web, mobile, and AI projects.",
   path: "/contact",
+  keywords: [
+    "Contact STIROX Technologies",
+    "STIROX Kolhapur Address",
+    "IT Company Devkar Panand Kolhapur",
+    "Software Development Kolhapur Contact",
+  ],
 });
 
 export default function ContactPage() {
@@ -116,8 +122,11 @@ export default function ContactPage() {
                         {siteConfig.contact.address.line1}
                       </p>
                       <p className="text-xs text-muted mt-0.5 leading-relaxed">
-                        {siteConfig.contact.address.line2} &mdash;{" "}
-                        {siteConfig.contact.address.postalCode}
+                        {siteConfig.contact.address.line2},{" "}
+                        {siteConfig.contact.address.city},{" "}
+                        {siteConfig.contact.address.state}{" "}
+                        {siteConfig.contact.address.postalCode},{" "}
+                        {siteConfig.contact.address.country}
                       </p>
                       {siteConfig.contact.googleMapsLink && (
                         <a

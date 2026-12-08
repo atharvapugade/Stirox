@@ -29,6 +29,9 @@ export function Footer() {
               intelligent software, cloud platforms, and digital transformation
               solutions.
             </p>
+            <p className="text-xs font-mono text-subtle">
+              {siteConfig.registeredLabel} &middot; Kolhapur, Maharashtra, India
+            </p>
 
             <div className="pt-1">
               {socialEntries.length > 0 ? (

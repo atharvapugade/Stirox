@@ -13,10 +13,16 @@ import {
 import { CtaSection } from "@/components/sections/CtaSection";
 
 export const metadata = buildPageMetadata({
-  title: `About Us | ${siteConfig.companyName}`,
+  title: `About Us | ${siteConfig.companyName} — Kolhapur IT & Software Company`,
   description:
-    "About STIROX Technologies Pvt. Ltd.—our vision, mission, core values, and engineering approach.",
+    "About STIROX Technologies Pvt. Ltd.—registered in December 2026 in Kolhapur, Maharashtra, India. Learn about our vision, mission, core values, and software engineering approach.",
   path: "/about",
+  keywords: [
+    "STIROX Technologies Pvt Ltd",
+    "About STIROX Kolhapur",
+    "IT Company in Kolhapur",
+    "Software Company Registered December 2026",
+  ],
 });
 
 const CORE_VALUES = [
@@ -51,8 +57,10 @@ export default function AboutPage() {
               Software Engineering Built Around Real Business Needs
             </h1>
             <p className="mt-4 text-base sm:text-lg text-muted max-w-2xl leading-relaxed">
-              {siteConfig.companyName} builds custom software, web and mobile
-              platforms, AI workflows, and cloud systems across industries.
+              Registered in December 2026 and headquartered in Kolhapur,
+              Maharashtra, {siteConfig.companyName} builds custom software, web
+              and mobile platforms, AI workflows, and cloud systems across
+              industries.
             </p>
           </Reveal>
         </div>
@@ -71,11 +79,12 @@ export default function AboutPage() {
           </Reveal>
 
           <Reveal delay={0.08} className="space-y-3">
-            <SectionHeader eyebrow="Our Story" title="Focused on Craft & Adaptability" />
+            <SectionHeader eyebrow="Our Story" title="Registered December 2026 in Kolhapur" />
             <p className="text-base text-muted leading-relaxed">
-              Founded as a modern IT startup, STIROX brings clean architecture,
-              thoughtful UI/UX, and practical technology consulting to growing
-              companies and enterprises alike.
+              Registered in December 2026 in Kolhapur, Maharashtra, STIROX
+              brings clean software architecture, thoughtful UI/UX, and
+              practical IT consulting to regional enterprises, startups, and
+              global teams.
             </p>
           </Reveal>
         </div>

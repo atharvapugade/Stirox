@@ -13,10 +13,18 @@ import {
 import { CtaSection } from "@/components/sections/CtaSection";
 
 export const metadata = buildPageMetadata({
-  title: `Services & Technology Solutions | ${siteConfig.companyName}`,
+  title: `IT & Software Development Services in Kolhapur | ${siteConfig.companyName}`,
   description:
-    "Software development, web and mobile apps, AI solutions, ERP/CRM, cloud engineering, and IT consulting by STIROX Technologies.",
+    "Full-spectrum IT services from STIROX Technologies Pvt. Ltd. in Kolhapur, Maharashtra—custom software, web & mobile apps, AI/ML, ERP/CRM, cloud engineering, and IT consulting.",
   path: "/services",
+  keywords: [
+    "IT Services in Kolhapur",
+    "Software Development Kolhapur",
+    "Web Development Company Kolhapur",
+    "Mobile App Development Kolhapur",
+    "AI Solutions Maharashtra",
+    "STIROX Technologies Services",
+  ],
 });
 
 export default function ServicesPage() {

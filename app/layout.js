@@ -49,6 +49,14 @@ export const viewport = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <head>
+        <link
+          rel="alternate"
+          type="text/plain"
+          href="/llms.txt"
+          title="STIROX Technologies AI & LLM Context"
+        />
+      </head>
       <body className="min-h-screen flex flex-col bg-canvas font-sans text-ink antialiased">
         <JsonLd data={getOrganizationSchema()} />
         <JsonLd data={getWebsiteSchema()} />

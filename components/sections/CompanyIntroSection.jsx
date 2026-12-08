@@ -4,9 +4,9 @@ import { Reveal } from "@/components/animations/MotionPrimitives";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 
 const PILLARS = [
-  { code: "01", label: "Business-Aligned Architecture" },
-  { code: "02", label: "Clean, Maintainable Engineering" },
-  { code: "03", label: "Built to Scale Across Industries" },
+  { code: "01", label: "Registered December 2026 · Kolhapur, Maharashtra" },
+  { code: "02", label: "Business-Aligned Software & AI Architecture" },
+  { code: "03", label: "Built to Scale Locally & Worldwide" },
 ];
 
 export function CompanyIntroSection() {
@@ -18,7 +18,7 @@ export function CompanyIntroSection() {
             <SectionHeader
               eyebrow="Who We Are"
               title="Technology That Moves Businesses Forward."
-              description="STIROX Technologies blends engineering depth, clean design, and practical strategy to solve real operational challenges."
+              description="Headquartered in Kolhapur, Maharashtra and registered in December 2026, STIROX Technologies blends engineering depth, clean design, and practical IT consulting for businesses locally and globally."
             />
             <div className="mt-5 sm:mt-7">
               <Link
