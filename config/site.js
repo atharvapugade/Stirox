@@ -12,7 +12,7 @@ export const siteConfig = {
   registeredLabel: "Registered December 2026",
   description:
     "STIROX Technologies Pvt. Ltd. is an IT and software development company registered in December 2026 in Kolhapur, Maharashtra, India, delivering custom software, website and mobile app development, AI/ML solutions, ERP/CRM systems, cloud engineering, and IT consulting.",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://stiroxtechnologies.com",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://stirox.in",
   logo: {
     light: "/logo/stirox-logo-light.png",
     dark: "/logo/stirox-logo-dark.png",
